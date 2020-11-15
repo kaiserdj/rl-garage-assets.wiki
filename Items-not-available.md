@@ -1,0 +1,9 @@
+This is a list of the objects that are not within the rocket league of pc (list of the steam version, I do not know if it varies in Epic game)
+
+**List not yet finished, is in process**
+
+|Name|Data|Image|
+| :----: | :----: | :----: |
+| Mario | `{"name":"Mario","category":"Toppers","platform":"SWITCH","photo":true,"desc":true,"group":true,"group-owner":false,"series":true,"series-owner":false,"rarity":"Common","hasteams":false,"edition":true,"editionname":true,"hascolors":false,"dlcpack":true,"tradelock":true,"src":"https://rocket-league.com/content/media/items/avatar/220px/6d1e0691e81510619367.png","id-rl-garage":"960"}` | ![image](https://user-images.githubusercontent.com/5487950/99187415-c7f00a00-2756-11eb-936d-10d1dd9be389.png)|
+| Luigi | `{"name":"Luigi","category":"Toppers","platform":"SWITCH","photo":true,"desc":true,"group":true,"group-owner":false,"series":true,"series-owner":false,"rarity":"Common","hasteams":false,"edition":true,"editionname":true,"hascolors":false,"dlcpack":true,"tradelock":true,"src":"https://rocket-league.com/content/media/items/avatar/220px/8b29a5d1711510619351.png","id-rl-garage":"959"}` | ![image](https://user-images.githubusercontent.com/5487950/99187583-bf4c0380-2757-11eb-990e-a0ca866f2cf7.png)|
+| Sunset Overdrive - Fizzie | `{"name":"Sunset Overdrive - Fizzie","category":"Antennas","platform":"XBOX","photo":true,"desc":true,"group":"Video Games","group-owner":false,"series":true,"series-owner":false,"rarity":"Common","hasteams":false,"edition":true,"editionname":true,"hascolors":false,"dlcpack":true,"tradelock":true,"src":"https://rocket-league.com/content/media/items/avatar/220px/03e9dae1151509569313.png","id-rl-garage":"940"}` | ![image](https://user-images.githubusercontent.com/5487950/99187624-00dcae80-2758-11eb-81b6-92bc8473fc66.png)|
